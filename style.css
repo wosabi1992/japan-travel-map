@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+}
+
+#map {
+    height: 100vh;
+    width: 70%;
+    float: left;
+}
+
+#itinerary {
+    width: 30%;
+    height: 100vh;
+    background-color: white;
+    float: right;
+    padding: 20px;
+    overflow-y: auto;
+    border-left: 2px solid #ddd;
+}
+
+#itinerary h2 {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+}
+
+.itinerary-item {
+    background-color: #f9f9f9;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.itinerary-item:hover {
+    background-color: #e8f5e9;
+}
+
+.itinerary-date {
+    font-weight: bold;
+    color: #4CAF50;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.itinerary-content {
+    color: #666;
+    line-height: 1.5;
+}
+
+.leaflet-popup-content {
+    text-align: center;
+}
+
+.leaflet-popup-content h3 {
+    color: #4CAF50;
+    margin-bottom: 5px;
+}
+
+.leaflet-popup-content p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.route-line {
+    stroke: #FF5722;
+    stroke-width: 3;
+    fill: none;
+    opacity: 0.7;
+}
+
+.marker-icon {
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    #map, #itinerary {
+        width: 100%;
+        height: 50vh;
+    }
+}

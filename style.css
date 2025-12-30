@@ -88,6 +88,36 @@ body {
     border-radius: 50%;
 }
 
+.spot-marker-icon {
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    line-height: 28px;
+    border-radius: 50%;
+}
+
+.spot-popup {
+    max-width: 250px;
+}
+
+.spot-popup h3 {
+    color: #FF9800;
+    margin-bottom: 8px;
+    font-size: 18px;
+    border-bottom: 1px solid #FFC107;
+    padding-bottom: 5px;
+}
+
+.spot-popup p {
+    margin: 6px 0;
+    color: #333;
+    line-height: 1.4;
+}
+
+.spot-popup strong {
+    color: #FF5722;
+}
+
 @media (max-width: 768px) {
     #map, #itinerary {
         width: 100%;
